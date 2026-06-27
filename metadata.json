@@ -1,0 +1,8 @@
+{
+  "name": "Lucent",
+  "description": "EMS documentation platform with camera and audio integration, compliant with NEMSIS 3.5 standards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
